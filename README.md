@@ -1,10 +1,10 @@
 # EdTech LMS - SKILIO
 
-A modular Learning Management System built with Node.js (ESM), Express, MongoDB, and a React + Redux frontend. The backend follows a layered, feature-module architecture with manual dependency injection and OOP design patterns.
+A modular Learning Management System built with Node.js, Express, MongoDB, and a React + Redux frontend. The backend follows a layered, feature-module architecture with manual dependency injection and OOP design patterns.
 
 ## Requirements
 
-- Node.js 18+ (uses native ESM; tested against 20)
+- Node.js 18+
 - A running MongoDB instance (local `mongod` or a connection string in `.env`)
 
 ## Setup

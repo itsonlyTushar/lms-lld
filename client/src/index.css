@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F6BFE;
+  --color-heading: #16242E;
+  --color-body: #7F919C;
+  --color-background: #F4F7F9;
+  --color-surface: #FFFFFF;
+  --color-danger: #EF4444;
+  --font-sans: 'Poppins', system-ui, sans-serif;
+  --font-heading: 'Poppins', system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    font-family: var(--font-sans);
+    color-scheme: light;
+    background-color: var(--color-background);
+    color: var(--color-body);
+    
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-heading);
+    font-weight: 600;
+    margin-top: 0;
+  }
+
+  p {
+    color: var(--color-body);
+  }
+}

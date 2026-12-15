@@ -2,10 +2,10 @@ import axios from "axios";
 
 // SETTING UP THE API CLIENT CONSUMPTION
 export const api = axios.create({
-  baseURL: "/api",
+  baseURL: import.meta.env.VITE_API_URL || "/api",
   headers: {
-    "Content-Type": "application/json"
-  }
+    "Content-Type": "application/json",
+  },
 });
 
 api.interceptors.request.use((config) => {
@@ -19,7 +19,10 @@ api.interceptors.request.use((config) => {
 api.interceptors.response.use(
   (response) => response,
   (error) => {
-    const message = error.response?.data?.error || error.message || "An unexpected error occurred";
+    const message =
+      error.response?.data?.error ||
+      error.message ||
+      "An unexpected error occurred";
     return Promise.reject(new Error(message));
-  }
+  },
 );
